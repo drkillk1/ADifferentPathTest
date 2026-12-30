@@ -1,0 +1,18 @@
+{% extends "cms/base.html" %}
+{% block title %}Staff sign in{% endblock %}
+{% block content %}
+<main class="cms-center">
+  <section class="cms-signin">
+    <div class="cms-kicker">Staff access</div>
+    <h1>Welcome back.</h1>
+    <p>Sign in with the Google account approved by your site administrator to update the website.</p>
+    <button id="google-login" type="button" class="cms-google" disabled>
+      <span aria-hidden="true" class="cms-google-mark">G</span> Continue with Google
+    </button>
+    <p id="login-message" class="cms-status" role="status" aria-live="polite">Loading secure sign-in…</p>
+    <a href="{{ url_for('site.home') }}">Return to the public website</a>
+  </section>
+</main>
+<script id="cms-firebase-config" type="application/json">{{ firebase_config | tojson }}</script>
+<script type="module" src="{{ url_for('static', filename='js/cms-login.js') }}"></script>
+{% endblock %}

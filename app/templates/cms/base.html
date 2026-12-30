@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>{% block title %}Staff workspace{% endblock %} · A Different Path</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/cms.css') }}">
+  <script defer src="{{ url_for('static', filename='js/cms-common.js') }}"></script>
+  {% block head %}{% endblock %}
+</head>
+<body class="cms">
+  <header class="cms-top">
+    <a class="cms-brand" href="{{ url_for('cms.dashboard') }}">
+      <img src="{{ url_for('static', filename='img/logo.png') }}" alt="">
+      <span>A Different Path <small>Website editor</small></span>
+    </a>
+    {% if g.cms_email %}
+    <nav class="cms-nav" aria-label="Staff navigation">
+      <a href="{{ url_for('cms.dashboard') }}">Pages</a>
+      {% if g.cms_role == 'admin' %}<a href="{{ url_for('cms.staff') }}">Manage staff</a>{% endif %}
+      <a href="{{ url_for('site.home') }}" target="_blank" rel="noopener">View website</a>
+      <button type="button" class="cms-quiet" id="cms-logout">Sign out</button>
+    </nav>
+    {% endif %}
+  </header>
+  {% block content %}{% endblock %}
+</body>
+</html>

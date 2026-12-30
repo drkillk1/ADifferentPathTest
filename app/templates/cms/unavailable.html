@@ -1,0 +1,3 @@
+{% extends "cms/base.html" %}
+{% block title %}Editor unavailable{% endblock %}
+{% block content %}<main class="cms-center"><section class="cms-signin"><h1>Website editor unavailable</h1><p>The editor is not configured yet or cannot connect to its database. Your public website remains available. Please contact the site administrator or try again later.</p><a href="{{ url_for('site.home') }}">Return to website</a></section></main>{% endblock %}

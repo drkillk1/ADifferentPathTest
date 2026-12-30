@@ -1,0 +1,3 @@
+{% extends "cms/base.html" %}
+{% block title %}Access denied{% endblock %}
+{% block content %}<main class="cms-center"><section class="cms-signin"><h1>Access not granted</h1><p>This Google account is not authorized for this staff area. Contact your site administrator or sign in with an approved account.</p><a class="cms-primary" href="{{ url_for('cms.login') }}">Sign in with another account</a><a href="{{ url_for('site.home') }}">Return to website</a></section></main>{% endblock %}

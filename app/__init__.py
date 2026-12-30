@@ -27,6 +27,9 @@ def create_app():
     from app.routes import bp as site_bp
     app.register_blueprint(site_bp)
 
+    from app.cms import init_cms
+    init_cms(app)
+
     return app
 
 
