@@ -3,10 +3,10 @@
 {% block content %}
 <section class="hero" style="padding-top:64px;">
   <div class="container">
-    <h1 class="hero__title">Who We Are</h1>
+    <h1 class="hero__title" data-cms-key="who_we_are.001">{{ cms_text('who_we_are.001') }}</h1>
     <p class="hero__subtitle hero__subtitle--large">
-      A Different Path is a community-based nonprofit serving historically marginalized communities throughout California.
-      <span class="hero__subtitleSmall">Rooted in Faith, Hope & Change, our work centers mental health education, support, and access to resources for trauma-impacted youth, adults, and families.</span>
+      <span class="cms-intro-text" data-cms-key="who_we_are.002">{{ cms_text('who_we_are.002') }}</span>
+      <span class="hero__subtitleSmall" data-cms-key="who_we_are.003">{{ cms_text('who_we_are.003') }}</span>
     </p>
 
     <div class="actions">
@@ -21,23 +21,23 @@
   <div class="container">
     <div class="grid">
       <div class="proCard reveal" style="grid-column: span 12; padding:22px;">
-        <h2 style="margin:0 0 10px;">Mental Health Education & Support</h2>
-        <p style="margin:0; color:var(--muted); line-height:1.7;">
-          We create welcoming education, wellness, and resource pathways that help people understand their options, build coping tools, and take the next step with support.
+        <h2 style="margin:0 0 10px;" data-cms-key="who_we_are.004">{{ cms_text('who_we_are.004') }}</h2>
+        <p style="margin:0; color:var(--muted); line-height:1.7;" data-cms-key="who_we_are.005">
+          {{ cms_text('who_we_are.005') }}
         </p>
       </div>
 
       <div class="proCard reveal" style="grid-column: span 6; padding:22px;">
-  <h3 style="margin:0 0 6px;">Education & workshops</h3>
-  <p style="margin:0; color:var(--muted); line-height:1.7;">
-    Learning spaces that build understanding, coping tools, and community connection.
+  <h3 style="margin:0 0 6px;" data-cms-key="who_we_are.006">{{ cms_text('who_we_are.006') }}</h3>
+  <p style="margin:0; color:var(--muted); line-height:1.7;" data-cms-key="who_we_are.007">
+    {{ cms_text('who_we_are.007') }}
   </p>
 </div>
 
 <div class="proCard reveal" style="grid-column: span 6; padding:22px;">
-  <h3 style="margin:0 0 6px;">Tools & resources</h3>
-  <p style="margin:0; color:var(--muted); line-height:1.7;">
-    Practical guides and resource links that help you take the next step with clarity.
+  <h3 style="margin:0 0 6px;" data-cms-key="who_we_are.008">{{ cms_text('who_we_are.008') }}</h3>
+  <p style="margin:0; color:var(--muted); line-height:1.7;" data-cms-key="who_we_are.009">
+    {{ cms_text('who_we_are.009') }}
   </p>
 </div>
 

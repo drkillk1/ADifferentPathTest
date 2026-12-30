@@ -1,0 +1,25 @@
+{% extends "cms/base.html" %}
+{% block title %}Manage staff{% endblock %}
+{% block content %}
+<main class="cms-shell cms-staff">
+  <a class="cms-back" href="{{ url_for('cms.dashboard') }}">← All pages</a>
+  <h1>Manage staff access</h1>
+  <p>Approve the exact email address associated with a staff member's Google account. They can then sign in at <strong>/admin/</strong> and publish text changes.</p>
+  <form id="cms-add-staff" class="cms-staff-form">
+    <div><label for="cms-email">Google account email</label><input type="email" id="cms-email" placeholder="staff@example.org" autocomplete="off" required maxlength="254"></div>
+    <button class="cms-primary" type="submit">Add editor</button>
+  </form>
+  <p class="cms-status" id="cms-staff-message" aria-live="polite"></p>
+  <div class="cms-staff-list">
+    {% for entry in entries %}
+    <div class="cms-staffrow">
+      <div><strong>{{ entry.email }}</strong><small>{{ "Administrator" if entry.role == "admin" else "Editor" }} · {{ "Configured in Render" if entry.source == "Render" else "Managed here" }}</small></div>
+      {% if entry.source != "Render" %}<button type="button" class="cms-danger cms-remove" data-email="{{ entry.email }}">Remove</button>{% else %}<span class="cms-tag">Configured</span>{% endif %}
+    </div>
+    {% else %}<p>No approved accounts are configured.</p>{% endfor %}
+  </div>
+  <p class="cms-help">Administrator accounts and any initial editor addresses configured in Render must be changed in Render. Dashboard-managed editors take effect immediately.</p>
+</main>
+<script id="cms-staff-state" type="application/json">{{ {"addUrl":url_for("cms.add_staff"),"removeUrl":url_for("cms.remove_staff")}|tojson }}</script>
+<script defer src="{{ url_for('static', filename='js/cms-staff.js') }}"></script>
+{% endblock %}

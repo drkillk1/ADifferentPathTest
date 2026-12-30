@@ -1,0 +1,21 @@
+{% extends "cms/base.html" %}
+{% block title %}Website pages{% endblock %}
+{% block content %}
+<main class="cms-shell">
+  <div class="cms-welcome">
+    <div><div class="cms-kicker">Website content</div><h1>Which page would you like to edit?</h1>
+    <p>Select a page, update the text and preview your changes before publishing.</p></div>
+    <div class="cms-identity"><span>Signed in as</span><strong>{{ g.cms_email }}</strong><small>{{ 'Administrator' if g.cms_role == 'admin' else 'Editor' }}</small></div>
+  </div>
+  <div class="cms-pagegrid">
+    {% for page, entry in pages.items() %}
+    <a class="cms-pagecard" href="{{ url_for('cms.edit', page=page) }}">
+      <span class="cms-pageicon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h5"/></svg></span>
+      <h2>{{ entry.label }}</h2>
+      <span>{{ entry.fields|length }} editable text fields</span>
+      <strong class="cms-cardlink">Edit page <span aria-hidden="true">→</span></strong>
+    </a>
+    {% endfor %}
+  </div>
+</main>
+{% endblock %}

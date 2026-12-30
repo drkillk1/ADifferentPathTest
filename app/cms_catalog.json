@@ -1,0 +1,1055 @@
+{
+  "home": {
+    "label": "Home",
+    "fields": [
+      {
+        "key": "home.001",
+        "label": "Page heading",
+        "section": "Home",
+        "default": "A Different Path",
+        "max_length": 240
+      },
+      {
+        "key": "home.002",
+        "label": "Page introduction",
+        "section": "Home",
+        "default": "A community-based nonprofit serving historically marginalized communities throughout California. Rooted in Faith, Hope, and Change, we provide mental health education and support to trauma-impacted youth, adults, and families.",
+        "max_length": 4000
+      },
+      {
+        "key": "home.003",
+        "label": "Section heading",
+        "section": "Our Values",
+        "default": "Our Values",
+        "max_length": 240
+      },
+      {
+        "key": "home.004",
+        "label": "Value title",
+        "section": "Equity",
+        "default": "Equity",
+        "max_length": 240
+      },
+      {
+        "key": "home.005",
+        "label": "Value description",
+        "section": "Equity",
+        "default": "We work to reduce barriers to care and ensure support is accessible, respectful, and community-informed.",
+        "max_length": 4000
+      },
+      {
+        "key": "home.006",
+        "label": "Value title",
+        "section": "Hope",
+        "default": "Hope",
+        "max_length": 240
+      },
+      {
+        "key": "home.007",
+        "label": "Value description",
+        "section": "Hope",
+        "default": "We help people reconnect with possibility through encouragement, consistency, and practical tools.",
+        "max_length": 4000
+      },
+      {
+        "key": "home.008",
+        "label": "Value title",
+        "section": "Integrity",
+        "default": "Integrity",
+        "max_length": 240
+      },
+      {
+        "key": "home.009",
+        "label": "Value description",
+        "section": "Integrity",
+        "default": "We lead with honesty, cultural humility, and care — doing what we say we’ll do, and learning as we go.",
+        "max_length": 4000
+      },
+      {
+        "key": "home.010",
+        "label": "Value title",
+        "section": "Accountability",
+        "default": "Accountability",
+        "max_length": 240
+      },
+      {
+        "key": "home.011",
+        "label": "Value description",
+        "section": "Accountability",
+        "default": "We measure impact, listen to feedback, and stay responsible to the people and communities we serve.",
+        "max_length": 4000
+      }
+    ]
+  },
+  "who_we_are": {
+    "label": "Who We Are",
+    "fields": [
+      {
+        "key": "who_we_are.001",
+        "label": "Page heading",
+        "section": "Who We Are",
+        "default": "Who We Are",
+        "max_length": 240
+      },
+      {
+        "key": "who_we_are.002",
+        "label": "Page introduction",
+        "section": "Who We Are",
+        "default": "A Different Path is a community-based nonprofit serving historically marginalized communities throughout California.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_we_are.003",
+        "label": "Introduction (continued)",
+        "section": "Who We Are",
+        "default": "Rooted in Faith, Hope & Change, our work centers mental health education, support, and access to resources for trauma-impacted youth, adults, and families.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_we_are.004",
+        "label": "Heading",
+        "section": "Mental Health Education & Support",
+        "default": "Mental Health Education & Support",
+        "max_length": 240
+      },
+      {
+        "key": "who_we_are.005",
+        "label": "Text",
+        "section": "Mental Health Education & Support",
+        "default": "We create welcoming education, wellness, and resource pathways that help people understand their options, build coping tools, and take the next step with support.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_we_are.006",
+        "label": "Heading",
+        "section": "Education & workshops",
+        "default": "Education & workshops",
+        "max_length": 240
+      },
+      {
+        "key": "who_we_are.007",
+        "label": "Text",
+        "section": "Education & workshops",
+        "default": "Learning spaces that build understanding, coping tools, and community connection.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_we_are.008",
+        "label": "Heading",
+        "section": "Tools & resources",
+        "default": "Tools & resources",
+        "max_length": 240
+      },
+      {
+        "key": "who_we_are.009",
+        "label": "Text",
+        "section": "Tools & resources",
+        "default": "Practical guides and resource links that help you take the next step with clarity.",
+        "max_length": 4000
+      }
+    ]
+  },
+  "who_guides_us": {
+    "label": "Who Guides Us",
+    "fields": [
+      {
+        "key": "who_guides_us.001",
+        "label": "Page heading",
+        "section": "Who Guides Us",
+        "default": "Who Guides Us",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.002",
+        "label": "Page introduction",
+        "section": "Who Guides Us",
+        "default": "Our Board of Directors helps protect the mission, strengthen accountability, and guide sustainable community impact.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_guides_us.003",
+        "label": "Heading",
+        "section": "Board of Directors",
+        "default": "Board of Directors",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.004",
+        "label": "Section introduction",
+        "section": "Board of Directors",
+        "default": "Our Board of Directors supports mission direction, community connection, and responsible stewardship for A Different Path.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_guides_us.005",
+        "label": "Board statement",
+        "section": "Board of Directors",
+        "default": "Our Board of Directors is committed to thoughtful leadership, ethical care, and decisions rooted in the needs and strengths of the communities we serve.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_guides_us.006",
+        "label": "Statement attribution",
+        "section": "Board of Directors",
+        "default": "— Board Statement",
+        "max_length": 4000
+      },
+      {
+        "key": "who_guides_us.007",
+        "label": "Staff name",
+        "section": "Ms. Shayla",
+        "default": "Ms. Shayla",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.008",
+        "label": "Staff role",
+        "section": "Ms. Shayla",
+        "default": "Board President",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.009",
+        "label": "Staff name",
+        "section": "Ms. Prena",
+        "default": "Ms. Prena",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.010",
+        "label": "Staff role",
+        "section": "Ms. Prena",
+        "default": "Board Secretary",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.011",
+        "label": "Staff name",
+        "section": "Ms. Ahisha",
+        "default": "Ms. Ahisha",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.012",
+        "label": "Staff role",
+        "section": "Ms. Ahisha",
+        "default": "Founder",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.013",
+        "label": "Staff name",
+        "section": "Ms. LaRita",
+        "default": "Ms. LaRita",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.014",
+        "label": "Staff role",
+        "section": "Ms. LaRita",
+        "default": "Co-Founder",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.015",
+        "label": "Staff name",
+        "section": "Ms. April",
+        "default": "Ms. April",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.016",
+        "label": "Staff role",
+        "section": "Ms. April",
+        "default": "Board Advisor",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.017",
+        "label": "Staff name",
+        "section": "Ms. Mishae",
+        "default": "Ms. Mishae",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.018",
+        "label": "Staff role",
+        "section": "Ms. Mishae",
+        "default": "Board Advisor",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.019",
+        "label": "Text",
+        "section": "Ms. Mishae",
+        "default": "Supports board leadership, governance priorities, and mission alignment across the organization.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_guides_us.020",
+        "label": "Text",
+        "section": "Ms. Mishae",
+        "default": "Supports governance documentation, records, and process clarity to keep operations accountable.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_guides_us.021",
+        "label": "Text",
+        "section": "Ms. Mishae",
+        "default": "Guides the organization’s mission direction and community-informed approach to mental wellness support.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_guides_us.022",
+        "label": "Text",
+        "section": "Ms. Mishae",
+        "default": "Supports program development, operations, and service pathways that create accessible support options.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_guides_us.023",
+        "label": "Text",
+        "section": "Ms. Mishae",
+        "default": "Provides guidance and perspective to strengthen planning, partnerships, and community engagement.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_guides_us.024",
+        "label": "Text",
+        "section": "Ms. Mishae",
+        "default": "Supports leadership with strategic insight and community-informed guidance for sustainable impact.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_guides_us.025",
+        "label": "Callout heading",
+        "section": "Ms. Mishae",
+        "default": "Interested in joining our board?",
+        "max_length": 240
+      },
+      {
+        "key": "who_guides_us.026",
+        "label": "Callout description",
+        "section": "Ms. Mishae",
+        "default": "We welcome mission-aligned community members who want to support governance, stewardship, and long-term impact.",
+        "max_length": 4000
+      }
+    ]
+  },
+  "who_serves_you": {
+    "label": "Who Serves You",
+    "fields": [
+      {
+        "key": "who_serves_you.001",
+        "label": "Page heading",
+        "section": "Who Serves You",
+        "default": "Who Serves You",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.002",
+        "label": "Page introduction",
+        "section": "Who Serves You",
+        "default": "Meet the clinical and wellness practitioners who provide supportive, trauma-informed, and community-centered care.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_serves_you.003",
+        "label": "Heading",
+        "section": "Meet Our Clinical Wellness Practitioners",
+        "default": "Meet Our Clinical Wellness Practitioners",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.004",
+        "label": "Section introduction",
+        "section": "Meet Our Clinical Wellness Practitioners",
+        "default": "Our team supports participant care through clinical guidance, wellness support, and compassionate follow-through.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_serves_you.005",
+        "label": "Staff name",
+        "section": "Ms. Chanise",
+        "default": "Ms. Chanise",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.006",
+        "label": "Staff role",
+        "section": "Ms. Chanise",
+        "default": "Clinical Supervisor",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.007",
+        "label": "Staff biography",
+        "section": "Ms. Chanise",
+        "default": "Provides clinical supervision and guidance to support ethical, trauma-informed care and strong follow-through.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_serves_you.008",
+        "label": "Staff name",
+        "section": "Ms. Ahisha",
+        "default": "Ms. Ahisha",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.009",
+        "label": "Staff role",
+        "section": "Ms. Ahisha",
+        "default": "Mental Wellness Practitioner",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.010",
+        "label": "Staff biography",
+        "section": "Ms. Ahisha",
+        "default": "Supports mental wellness pathways with care coordination, participant-centered support, and practical next steps.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_serves_you.011",
+        "label": "Staff name",
+        "section": "Ms. LaRita",
+        "default": "Ms. LaRita",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.012",
+        "label": "Staff role",
+        "section": "Ms. LaRita",
+        "default": "Mental Wellness Practitioner",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.013",
+        "label": "Staff biography",
+        "section": "Ms. LaRita",
+        "default": "Provides supportive wellness services and helps participants navigate resources and consistent follow-up.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_serves_you.014",
+        "label": "Staff name",
+        "section": "Ms. Priscila",
+        "default": "Ms. Priscila",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.015",
+        "label": "Staff role",
+        "section": "Ms. Priscila",
+        "default": "Mental Wellness Practitioner",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.016",
+        "label": "Staff biography",
+        "section": "Ms. Priscila",
+        "default": "Helps support participants through wellness check-ins, care guidance, and progress-focused support planning.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_serves_you.017",
+        "label": "Staff name",
+        "section": "Ms. LaTiana",
+        "default": "Ms. LaTiana",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.018",
+        "label": "Staff role",
+        "section": "Ms. LaTiana",
+        "default": "Mental Wellness Practitioner",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.019",
+        "label": "Staff biography",
+        "section": "Ms. LaTiana",
+        "default": "Supports participant wellness with consistent communication, community-informed care, and resource connection.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_serves_you.020",
+        "label": "Staff name",
+        "section": "Mr. Christopher",
+        "default": "Mr. Christopher",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.021",
+        "label": "Staff role",
+        "section": "Mr. Christopher",
+        "default": "Mental Wellness Practitioner",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.022",
+        "label": "Staff biography",
+        "section": "Mr. Christopher",
+        "default": "Provides participant-centered wellness support and helps guide next steps with clarity, respect, and consistency.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_serves_you.023",
+        "label": "Callout heading",
+        "section": "Mr. Christopher",
+        "default": "Need Help Choosing The Right Support?",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.024",
+        "label": "Callout description",
+        "section": "Mr. Christopher",
+        "default": "Contact our office and we’ll help guide you toward the support pathway that fits your needs.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_serves_you.025",
+        "label": "Callout heading",
+        "section": "Mr. Christopher",
+        "default": "Know Your Preference?",
+        "max_length": 240
+      },
+      {
+        "key": "who_serves_you.026",
+        "label": "Callout description",
+        "section": "Mr. Christopher",
+        "default": "Go to Get Started to select your Wellness Practitioner or request the service that feels right for you.",
+        "max_length": 4000
+      }
+    ]
+  },
+  "who_we_rockin_with": {
+    "label": "Our Partners",
+    "fields": [
+      {
+        "key": "who_we_rockin_with.001",
+        "label": "Page heading",
+        "section": "Our Partners",
+        "default": "Our Partners",
+        "max_length": 240
+      },
+      {
+        "key": "who_we_rockin_with.002",
+        "label": "Page introduction",
+        "section": "Our Partners",
+        "default": "Community collaboration helps us build stronger pathways to wellness, education, and support.",
+        "max_length": 4000
+      },
+      {
+        "key": "who_we_rockin_with.003",
+        "label": "Heading",
+        "section": "Our Partners",
+        "default": "Our Partners",
+        "max_length": 240
+      },
+      {
+        "key": "who_we_rockin_with.004",
+        "label": "Callout heading",
+        "section": "Our Partners",
+        "default": "Become A Partner",
+        "max_length": 240
+      },
+      {
+        "key": "who_we_rockin_with.005",
+        "label": "Callout description",
+        "section": "Our Partners",
+        "default": "Interested in collaborating with A Different Path? Use the Get Involved form and tell us more about your organization or idea.",
+        "max_length": 4000
+      }
+    ]
+  },
+  "how_we_support": {
+    "label": "How We Support",
+    "fields": [
+      {
+        "key": "how_we_support.001",
+        "label": "Page heading",
+        "section": "How We Support",
+        "default": "How We Support",
+        "max_length": 240
+      },
+      {
+        "key": "how_we_support.002",
+        "label": "Page introduction",
+        "section": "How We Support",
+        "default": "Support pathways designed for healing, growth, accountability, and community connection. Explore available programs, learn how the process works, and choose the request form that fits your needs.",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.003",
+        "label": "Heading",
+        "section": "How It Works",
+        "default": "How It Works",
+        "max_length": 240
+      },
+      {
+        "key": "how_we_support.004",
+        "label": "Section introduction",
+        "section": "How It Works",
+        "default": "Submit a request, we respond, and we help you navigate next steps.",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.005",
+        "label": "Step title",
+        "section": "How It Works",
+        "default": "Open the request form",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.006",
+        "label": "Step description",
+        "section": "How It Works",
+        "default": "Choose a service below and open the form. It takes just a few minutes.",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.007",
+        "label": "Step title",
+        "section": "How It Works",
+        "default": "We follow up",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.008",
+        "label": "Step description",
+        "section": "How It Works",
+        "default": "Our team reaches out to confirm details and share next steps or resources.",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.009",
+        "label": "Step title",
+        "section": "How It Works",
+        "default": "Your support pathway begins",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.010",
+        "label": "Step description",
+        "section": "How It Works",
+        "default": "We connect you to the right program option, resources, or referrals.",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.011",
+        "label": "Heading",
+        "section": "Find A Path For You",
+        "default": "Find A Path For You",
+        "max_length": 240
+      },
+      {
+        "key": "how_we_support.012",
+        "label": "Section description",
+        "section": "Find A Path For You",
+        "default": "Choose the pathway that best matches your needs.",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.013",
+        "label": "Heading",
+        "section": "Footprints to Healing",
+        "default": "Footprints to Healing",
+        "max_length": 240
+      },
+      {
+        "key": "how_we_support.014",
+        "label": "Service description",
+        "section": "Footprints to Healing",
+        "default": "A youth-centered healing pathway for ages 12–18 that supports emotional wellness, coping tools, and growth after difficult experiences.",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.015",
+        "label": "Heading",
+        "section": "Adapting to A New Normal",
+        "default": "Adapting to A New Normal",
+        "max_length": 240
+      },
+      {
+        "key": "how_we_support.016",
+        "label": "Service description",
+        "section": "Adapting to A New Normal",
+        "default": "A support pathway for individuals and families navigating transition, stress, trauma, grief, or major life changes.",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.017",
+        "label": "Heading",
+        "section": "Life Coaching",
+        "default": "Life Coaching",
+        "max_length": 240
+      },
+      {
+        "key": "how_we_support.018",
+        "label": "Service description",
+        "section": "Life Coaching",
+        "default": "Goal-centered support for adults who want clarity, accountability, and practical steps toward a healthier direction forward.",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.019",
+        "label": "Heading",
+        "section": "Community Service",
+        "default": "Community Service",
+        "max_length": 240
+      },
+      {
+        "key": "how_we_support.020",
+        "label": "Service description",
+        "section": "Community Service",
+        "default": "A community-centered pathway that supports accountability, growth, and connection through meaningful service opportunities.",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.021",
+        "label": "Heading",
+        "section": "Community Programs",
+        "default": "Community Programs",
+        "max_length": 240
+      },
+      {
+        "key": "how_we_support.022",
+        "label": "Service description",
+        "section": "Community Programs",
+        "default": "Workshops, groups, and community-based initiatives that support wellness, education, and connection.",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.023",
+        "label": "Heading",
+        "section": "Professional Development",
+        "default": "Professional Development",
+        "max_length": 240
+      },
+      {
+        "key": "how_we_support.024",
+        "label": "Service description",
+        "section": "Professional Development",
+        "default": "Training, workshops, and speaking opportunities for organizations, schools, teams, and community professionals.",
+        "max_length": 4000
+      },
+      {
+        "key": "how_we_support.025",
+        "label": "Heading",
+        "section": "Get Involved",
+        "default": "Get Involved",
+        "max_length": 240
+      },
+      {
+        "key": "how_we_support.026",
+        "label": "Service description",
+        "section": "Get Involved",
+        "default": "Join the cause, partner with us, or help fund a program that supports community healing.",
+        "max_length": 4000
+      }
+    ]
+  },
+  "faqs": {
+    "label": "FAQs",
+    "fields": [
+      {
+        "key": "faqs.001",
+        "label": "Page heading",
+        "section": "FAQs",
+        "default": "Frequently Asked Questions",
+        "max_length": 240
+      },
+      {
+        "key": "faqs.002",
+        "label": "Page introduction",
+        "section": "FAQs",
+        "default": "If you don’t see what you need here, message us at the bottom of the page and we’ll help you find the right support.",
+        "max_length": 4000
+      },
+      {
+        "key": "faqs.003",
+        "label": "Heading",
+        "section": "Questions & Answers",
+        "default": "Questions & Answers",
+        "max_length": 240
+      },
+      {
+        "key": "faqs.004",
+        "label": "FAQ question",
+        "section": "What is A Different Path?",
+        "default": "What is A Different Path?",
+        "max_length": 240
+      },
+      {
+        "key": "faqs.005",
+        "label": "FAQ answer",
+        "section": "What is A Different Path?",
+        "default": "A Different Path is a community-based nonprofit serving historically marginalized communities throughout California through mental health education, wellness support, and community-based programs.",
+        "max_length": 4000
+      },
+      {
+        "key": "faqs.006",
+        "label": "FAQ question",
+        "section": "How do I get started?",
+        "default": "How do I get started?",
+        "max_length": 240
+      },
+      {
+        "key": "faqs.007",
+        "label": "FAQ answer",
+        "section": "How do I get started?",
+        "default": "Choose the support pathway that feels closest to your need. If you are unsure, contact our office and we will help guide you.",
+        "max_length": 4000
+      },
+      {
+        "key": "faqs.008",
+        "label": "FAQ question",
+        "section": "How can I get involved?",
+        "default": "How can I get involved?",
+        "max_length": 240
+      },
+      {
+        "key": "faqs.009",
+        "label": "FAQ answer",
+        "section": "How can I get involved?",
+        "default": "You can join the cause, support a program, explore board involvement, or connect about partnership opportunities through our Get Involved form.",
+        "max_length": 4000
+      },
+      {
+        "key": "faqs.010",
+        "label": "FAQ question",
+        "section": "Where are you located and what are your office hours?",
+        "default": "Where are you located and what are your office hours?",
+        "max_length": 240
+      },
+      {
+        "key": "faqs.011",
+        "label": "FAQ answer",
+        "section": "Where are you located and what are your office hours?",
+        "default": "We are located in Sacramento, California. Office hours are available by appointment and can be confirmed with our office before your visit.",
+        "max_length": 4000
+      },
+      {
+        "key": "faqs.012",
+        "label": "Callout heading",
+        "section": "Where are you located and what are your office hours?",
+        "default": "Still have questions?",
+        "max_length": 240
+      },
+      {
+        "key": "faqs.013",
+        "label": "Callout description",
+        "section": "Where are you located and what are your office hours?",
+        "default": "Connect with us and our team will help point you in the right direction.",
+        "max_length": 4000
+      }
+    ]
+  },
+  "get_started": {
+    "label": "Get Started",
+    "fields": [
+      {
+        "key": "get_started.001",
+        "label": "Page heading",
+        "section": "Get Started",
+        "default": "Get Started",
+        "max_length": 240
+      },
+      {
+        "key": "get_started.002",
+        "label": "Page introduction",
+        "section": "Get Started",
+        "default": "Support pathways designed for healing, growth, accountability, and community connection. Explore available programs, learn how the process works, and choose the request form that fits your needs.",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.003",
+        "label": "Heading",
+        "section": "How It Works",
+        "default": "How It Works",
+        "max_length": 240
+      },
+      {
+        "key": "get_started.004",
+        "label": "Section introduction",
+        "section": "How It Works",
+        "default": "Submit a request, we respond, and we help you navigate next steps.",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.005",
+        "label": "Step title",
+        "section": "How It Works",
+        "default": "Open the request form",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.006",
+        "label": "Step description",
+        "section": "How It Works",
+        "default": "Choose a service below and open the form. It takes just a few minutes.",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.007",
+        "label": "Step title",
+        "section": "How It Works",
+        "default": "We follow up",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.008",
+        "label": "Step description",
+        "section": "How It Works",
+        "default": "Our team reaches out to confirm details and share next steps or resources.",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.009",
+        "label": "Step title",
+        "section": "How It Works",
+        "default": "Your support pathway begins",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.010",
+        "label": "Step description",
+        "section": "How It Works",
+        "default": "We connect you to the right program option, resources, or referrals.",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.011",
+        "label": "Heading",
+        "section": "Find A Path For You",
+        "default": "Find A Path For You",
+        "max_length": 240
+      },
+      {
+        "key": "get_started.012",
+        "label": "Section description",
+        "section": "Find A Path For You",
+        "default": "Choose the pathway that best matches your needs.",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.013",
+        "label": "Heading",
+        "section": "Footprints to Healing",
+        "default": "Footprints to Healing",
+        "max_length": 240
+      },
+      {
+        "key": "get_started.014",
+        "label": "Service description",
+        "section": "Footprints to Healing",
+        "default": "A youth-centered healing pathway for ages 12–18 that supports emotional wellness, coping tools, and growth after difficult experiences.",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.015",
+        "label": "Heading",
+        "section": "Adapting to A New Normal",
+        "default": "Adapting to A New Normal",
+        "max_length": 240
+      },
+      {
+        "key": "get_started.016",
+        "label": "Service description",
+        "section": "Adapting to A New Normal",
+        "default": "A support pathway for individuals and families navigating transition, stress, trauma, grief, or major life changes.",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.017",
+        "label": "Heading",
+        "section": "Life Coaching",
+        "default": "Life Coaching",
+        "max_length": 240
+      },
+      {
+        "key": "get_started.018",
+        "label": "Service description",
+        "section": "Life Coaching",
+        "default": "Goal-centered support for adults who want clarity, accountability, and practical steps toward a healthier direction forward.",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.019",
+        "label": "Heading",
+        "section": "Community Service",
+        "default": "Community Service",
+        "max_length": 240
+      },
+      {
+        "key": "get_started.020",
+        "label": "Service description",
+        "section": "Community Service",
+        "default": "A community-centered pathway that supports accountability, growth, and connection through meaningful service opportunities.",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.021",
+        "label": "Heading",
+        "section": "Community Programs",
+        "default": "Community Programs",
+        "max_length": 240
+      },
+      {
+        "key": "get_started.022",
+        "label": "Service description",
+        "section": "Community Programs",
+        "default": "Workshops, groups, and community-based initiatives that support wellness, education, and connection.",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.023",
+        "label": "Heading",
+        "section": "Professional Development",
+        "default": "Professional Development",
+        "max_length": 240
+      },
+      {
+        "key": "get_started.024",
+        "label": "Service description",
+        "section": "Professional Development",
+        "default": "Training, workshops, and speaking opportunities for organizations, schools, teams, and community professionals.",
+        "max_length": 4000
+      },
+      {
+        "key": "get_started.025",
+        "label": "Heading",
+        "section": "Get Involved",
+        "default": "Get Involved",
+        "max_length": 240
+      },
+      {
+        "key": "get_started.026",
+        "label": "Service description",
+        "section": "Get Involved",
+        "default": "Join the cause, partner with us, or help fund a program that supports community healing.",
+        "max_length": 4000
+      }
+    ]
+  },
+  "donate": {
+    "label": "Donate",
+    "fields": [
+      {
+        "key": "donate.001",
+        "label": "Page heading",
+        "section": "Donate",
+        "default": "Donate",
+        "max_length": 240
+      },
+      {
+        "key": "donate.002",
+        "label": "Page introduction",
+        "section": "Donate",
+        "default": "Your support helps us expand mental health education and community care access. If you want to donate now, contact us and we’ll share current options.",
+        "max_length": 4000
+      }
+    ]
+  }
+}

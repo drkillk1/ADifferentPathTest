@@ -1,0 +1,52 @@
+{% extends "cms/base.html" %}
+{% block title %}Edit {{ entry.label }}{% endblock %}
+{% block content %}
+<main class="cms-editor">
+  <div class="cms-editorbar">
+    <div>
+      <a class="cms-back" href="{{ url_for('cms.dashboard') }}">← All pages</a>
+      <h1>{{ entry.label }}</h1>
+      <p class="cms-version" id="cms-version">Published version {{ state.version }}</p>
+    </div>
+    <div class="cms-editor-actions">
+      <button type="button" class="cms-secondary" id="cms-history">History</button>
+      <button type="button" class="cms-secondary" id="cms-discard" disabled>Discard changes</button>
+      <button type="button" class="cms-primary" id="cms-publish" disabled>Publish changes</button>
+    </div>
+  </div>
+  <p id="cms-message" class="cms-status cms-editor-status" role="status" aria-live="polite">Click highlighted text in the preview or select a text field below.</p>
+  <div class="cms-workspace">
+    <aside class="cms-editpanel" aria-label="Text editor">
+      <div class="cms-field-heading">
+        <label id="cms-fieldlabel" for="cms-value">Text</label>
+        <small id="cms-fieldsection"></small>
+      </div>
+      <textarea id="cms-value" rows="7" aria-describedby="cms-count"></textarea>
+      <div class="cms-field-footer"><small id="cms-count"></small><button type="button" id="cms-reset-field" class="cms-quiet">Use original text</button></div>
+      <label for="cms-search">Find text on this page</label>
+      <input id="cms-search" type="search" placeholder="Search headings or text…">
+      <label for="cms-field">Select text to edit</label>
+      <select id="cms-field" size="5" aria-label="Text field">
+        {% for field in entry.fields %}
+        <option value="{{ field.key }}">{{ field.label }} · {{ field.default|truncate(55, true) }}</option>
+        {% endfor %}
+      </select>
+      <p class="cms-help">Only text can be changed. Links, colors, images and page layout are protected. Changes here are a preview until you publish.</p>
+    </aside>
+    <section class="cms-previewpanel" aria-label="Live website preview">
+      <div class="cms-previewbar">
+        <span><span class="cms-previewdot"></span> Website preview</span>
+        <label class="cms-toggle"><input type="checkbox" id="cms-click-mode" checked> Click text to edit</label>
+      </div>
+      <iframe id="cms-preview" sandbox="allow-same-origin allow-scripts" src="{{ preview }}" title="Preview of {{ entry.label }}"></iframe>
+    </section>
+  </div>
+</main>
+<dialog id="cms-history-dialog" class="cms-dialog">
+  <div class="cms-dialog-header"><h2>Published versions</h2><button class="cms-quiet" type="button" id="cms-close-history" aria-label="Close history">Close</button></div>
+  <p id="cms-history-message" role="status"></p>
+  <div id="cms-revision-list"></div>
+</dialog>
+<script id="cms-page-state" type="application/json">{{ {"page": page, "fields": entry.fields, "state": state, "publishUrl": url_for('cms.publish', page=page), "historyUrl": url_for('cms.history', page=page), "restoreUrl": url_for('cms.restore', page=page)}|tojson }}</script>
+<script defer src="{{ url_for('static', filename='js/cms-editor.js') }}"></script>
+{% endblock %}

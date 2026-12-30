@@ -7,11 +7,9 @@
     <div class="hero__logo">
       <img src="{{ url_for('static', filename='img/logo.png') }}" alt="">
     </div>
-    <h1 class="hero__title">A Different Path</h1>
-    <p class="hero__subtitle">
-      A community-based nonprofit serving historically marginalized communities throughout California.
-      Rooted in Faith, Hope, and Change, we provide mental health education and support to trauma-impacted
-      youth, adults, and families.
+    <h1 class="hero__title" data-cms-key="home.001">{{ cms_text('home.001') }}</h1>
+    <p class="hero__subtitle" data-cms-key="home.002">
+      {{ cms_text('home.002') }}
     </p>
 
     <div class="actions">
@@ -23,7 +21,7 @@
 
 <section class="section">
   <div class="container">
-    <div class="hero__kicker" style="text-align:left;">Our Values</div>
+    <div class="hero__kicker" style="text-align:left;" data-cms-key="home.003">{{ cms_text('home.003') }}</div>
     <p style="margin:0 0 16px; color: var(--muted); max-width: 760px; line-height: 1.7;">
       Tap a value to learn more about the principles that guide our work.
     </p>
@@ -38,13 +36,13 @@
                    style="--bg:url('{{ url_for('static', filename='img/values_equity.jpg') }}');">
             <div class="valueSlide__shade"></div>
             <div class="valueSlide__content">
-              <div class="valueSlide__title">Equity</div>
+              <div class="valueSlide__title" data-cms-key="home.004">{{ cms_text('home.004') }}</div>
               <div class="valueSlide__hint">Click to read</div>
             </div>
             <div class="valueSlide__overlay">
-              <div class="valueSlide__overlayTitle">Equity</div>
-              <p class="valueSlide__overlayText">
-                We work to reduce barriers to care and ensure support is accessible, respectful, and community-informed.
+              <div class="valueSlide__overlayTitle" data-cms-key="home.004">{{ cms_text('home.004') }}</div>
+              <p class="valueSlide__overlayText" data-cms-key="home.005">
+                {{ cms_text('home.005') }}
               </p>
               <div class="valueSlide__overlayHint">Click to close</div>
             </div>
@@ -54,13 +52,13 @@
                    style="--bg:url('{{ url_for('static', filename='img/values_hope.jpg') }}');">
             <div class="valueSlide__shade"></div>
             <div class="valueSlide__content">
-              <div class="valueSlide__title">Hope</div>
+              <div class="valueSlide__title" data-cms-key="home.006">{{ cms_text('home.006') }}</div>
               <div class="valueSlide__hint">Click to read</div>
             </div>
             <div class="valueSlide__overlay">
-              <div class="valueSlide__overlayTitle">Hope</div>
-              <p class="valueSlide__overlayText">
-                We help people reconnect with possibility through encouragement, consistency, and practical tools.
+              <div class="valueSlide__overlayTitle" data-cms-key="home.006">{{ cms_text('home.006') }}</div>
+              <p class="valueSlide__overlayText" data-cms-key="home.007">
+                {{ cms_text('home.007') }}
               </p>
               <div class="valueSlide__overlayHint">Click to close</div>
             </div>
@@ -70,13 +68,13 @@
                    style="--bg:url('{{ url_for('static', filename='img/values_integrity.jpg') }}');">
             <div class="valueSlide__shade"></div>
             <div class="valueSlide__content">
-              <div class="valueSlide__title">Integrity</div>
+              <div class="valueSlide__title" data-cms-key="home.008">{{ cms_text('home.008') }}</div>
               <div class="valueSlide__hint">Click to read</div>
             </div>
             <div class="valueSlide__overlay">
-              <div class="valueSlide__overlayTitle">Integrity</div>
-              <p class="valueSlide__overlayText">
-                We lead with honesty, cultural humility, and care — doing what we say we’ll do, and learning as we go.
+              <div class="valueSlide__overlayTitle" data-cms-key="home.008">{{ cms_text('home.008') }}</div>
+              <p class="valueSlide__overlayText" data-cms-key="home.009">
+                {{ cms_text('home.009') }}
               </p>
               <div class="valueSlide__overlayHint">Click to close</div>
             </div>
@@ -86,13 +84,13 @@
                    style="--bg:url('{{ url_for('static', filename='img/values_accountability.jpg') }}');">
             <div class="valueSlide__shade"></div>
             <div class="valueSlide__content">
-              <div class="valueSlide__title">Accountability</div>
+              <div class="valueSlide__title" data-cms-key="home.010">{{ cms_text('home.010') }}</div>
               <div class="valueSlide__hint">Click to read</div>
             </div>
             <div class="valueSlide__overlay">
-              <div class="valueSlide__overlayTitle">Accountability</div>
-              <p class="valueSlide__overlayText">
-                We measure impact, listen to feedback, and stay responsible to the people and communities we serve.
+              <div class="valueSlide__overlayTitle" data-cms-key="home.010">{{ cms_text('home.010') }}</div>
+              <p class="valueSlide__overlayText" data-cms-key="home.011">
+                {{ cms_text('home.011') }}
               </p>
               <div class="valueSlide__overlayHint">Click to close</div>
             </div>
